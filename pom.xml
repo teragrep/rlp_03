@@ -263,6 +263,8 @@
             <exclude>test.sh</exclude>
             <!-- properties file -->
             <exclude>src/main/resources/**</exclude>
+            <!-- rpm pom -->
+            <exclude>rpm/rpm.pom.xml</exclude>
           </excludes>
         </configuration>
         <executions>
